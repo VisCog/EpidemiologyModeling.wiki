@@ -1,4 +1,4 @@
-Welcome to the EpidemiologyModeling wiki!
+### Welcome to the EpidemiologyModeling wiki!
 
 The idea is to take the idea that modeling is not specific to a particular domain, and apply it by looking (and implementing) some of the epidemiology models out there.
 
