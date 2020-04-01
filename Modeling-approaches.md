@@ -11,6 +11,11 @@ This model uses death rates rather than confirmed cases, and essentially curve f
 
 https://covid19.healthdata.org/projections?fbclid=IwAR22WmyWbVpZVYjNa5aMLBU17geiAcmn8FwiAy-wTJDO_2DpaYKYZA15hWs
 
+## Imperial College London 
+
+https://github.com/mrc-ide/COVID19_CFR_submission
+Use a Gamma model to account for exponential growth, using a growth rate of 0.14 a day and Bayesian estimates of variance
+
 ## Simulations 
 
 Here's a different approach
