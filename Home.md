@@ -8,9 +8,7 @@ Our introductory class will begin by discussing the strengths and weaknesses of 
 
 We will share data repositories and approaches, and possibly divide up into 'teams' based on programming languages/approaches to examine different methods.
 
-All are welcome - even people who aren't sensory scientists!
-
-To join the class 12-12.50 on Thursdays 
+All are welcome - even people who aren't sensory scientists! To join the class 12-12.50 on Thursdays you will need to contact ionefine@uw.edu for the zoom password (UW people have been sent it already). The other details for the zoom are here.
 
 Ione Fine is inviting you to a scheduled Zoom meeting.
 
