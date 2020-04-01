@@ -1,4 +1,11 @@
 ## Compartmental model.
+This can be thought of as a general approach to modeling rather than a specific model.
+
 The population is divided into compartments, with the assumption that every individual in the same compartment has the same characteristics.The models are usually investigated through ordinary differential equations (which are deterministic), but can also be viewed in a stochastic framework, which is more realistic but also more complicated to analyze. 
 
 https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology
+
+## IHME model
+
+This model uses death rates rather than confirmed cases, and essentially curve fits the data rather than trying to assume an underlying model.
+https://covid19.healthdata.org/projections?fbclid=IwAR22WmyWbVpZVYjNa5aMLBU17geiAcmn8FwiAy-wTJDO_2DpaYKYZA15hWs
