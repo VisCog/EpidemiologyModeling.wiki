@@ -10,3 +10,9 @@ https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology
 This model uses death rates rather than confirmed cases, and essentially curve fits the data rather than trying to assume an underlying model.
 
 https://covid19.healthdata.org/projections?fbclid=IwAR22WmyWbVpZVYjNa5aMLBU17geiAcmn8FwiAy-wTJDO_2DpaYKYZA15hWs
+
+## Simulations 
+
+Here's a different approach
+https://www.washingtonpost.com/graphics/2020/world/corona-simulator/
+
