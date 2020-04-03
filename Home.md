@@ -22,8 +22,8 @@ e. The effect of hospital capacity on morbidity
 What else?
 
 ### Methods - What is a model?
-I think this comment (from my uncle Ben Fine) is a good starting point for discussion.
-The notion of "model" has changed in a far from subtle way within economics. In the past, model meant a theory of something that might then be expressed mathematically for the purposes of statistical estimation. Now, it means equations to estimate with the implicit presumption that some vaguely expressed theory underpins it. If you ask an economics student today, what is your model, the answer will be an equation, not a theory. Does this matter? Yes, because if we want causation about which we can do something we have to know how things happen and what impact interventions have. The complexity of statistical estimation can often blind to the simple, well-known observation that correlation is not causation, and dependent and independent variables are statistical not theoretical terms. 
+I think this comment (from one of my many computational uncles) is a good starting point for discussion.
+The notion of "model" has changed in a far from subtle way within my field. In the past, model meant a theory of something that might then be expressed mathematically for the purposes of statistical estimation. Now, it means equations to estimate with the implicit presumption that some vaguely expressed theory underpins it. If you ask an economics student today, what is your model, the answer will be an equation, not a theory. Does this matter? Yes, because if we want causation about which we can do something we have to know how things happen and what impact interventions have. The complexity of statistical estimation can often blind to the simple, well-known observation that correlation is not causation, and dependent and independent variables are statistical not theoretical terms. 
 
 ### Methods - Specific difficulties
 
