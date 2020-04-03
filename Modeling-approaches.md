@@ -21,3 +21,9 @@ Use a Gamma model to account for exponential growth, using a growth rate of 0.14
 Here's a different approach
 https://www.washingtonpost.com/graphics/2020/world/corona-simulator/
 
+
+German Robert-Koch-Institut (in German!)
+https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Modellierung_Deutschland.pdf?__blob=publicationFile
+
+
+
