@@ -11,3 +11,7 @@ https://github.com/nytimes/covid-19-data
 https://www.ecdc.europa.eu/en/geographical-distribution-2019-ncov-cases
 
 All countries, available as CSV, JSON and XML
+
+## Nextstrain
+https://nextstrain.org/ncov
+Tracks the spread of coronavirus, inferred from tracking how the genome evolves and mutates. The data visualization is excellent, but scroll down for info on where the data comes from and how to access it. Nextstrain isn't limited to coronavirus so it could be helpful for those who were asking about data for other viruses.
