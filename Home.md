@@ -30,7 +30,7 @@ The notion of "model" has changed in a far from subtle way within my field. In t
 How do you model a whole curve from the rising part of an exponential.
 
 
-All are welcome - even people who aren't sensory scientists! To join the class 12-12.50 on Thursdays you will need to contact ionefine@uw.edu for the zoom password (UW people have been sent it already). The other details for the zoom are below. The class will be recorded, and details of where they are stored will be posted shortly.
+All are welcome - even people who aren't sensory scientists! To join the class 12-12.50 on Thursdays **you will need to contact ionefine@uw.edu for the zoom password** (UW people have been sent it already). The other details for the zoom are below. The class will be recorded, and details of where they are stored will be posted shortly.
 
 ****************************************************************
 Ione Fine is inviting you to a scheduled Zoom meeting.
@@ -55,7 +55,7 @@ Join Zoom Meeting
 https://washington.zoom.us/j/123081297?pwd=dTNCRTlwY1lqS25uVjNtd2h3cWJkUT09
 
 Meeting ID: 123 081 297
-Password: modeling
+
 
 One tap mobile
 +16465189805,,123081297# US (New York)
