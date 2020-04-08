@@ -19,3 +19,7 @@ Tracks the spread of coronavirus, inferred from tracking how the genome evolves 
 ## Academic Data Science Alliance
 https://www.academicdatascience.org/covid
 The Academic Data Science Alliance is working with partners to pull together data sets and data science resources related to the COVID-19 pandemic. Initiated by conversations with Columbia, NYU, UC Berkeley, and UW.
+
+## Figshare Dimensions
+https://dimensions.figshare.com/articles/Dimensions_COVID-19_publications_datasets_and_clinical_trials/11961063
+Dimensions has a lot of datasets related to COVID-19 as well as a repository of publications. 
