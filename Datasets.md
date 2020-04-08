@@ -22,3 +22,7 @@ The Academic Data Science Alliance is working with partners to pull together dat
 
 ## Figshare Dimensions
 [Dimensions](https://covid-19.dimensions.ai) has a lot of datasets related to COVID-19 as well as a repository of publications. 
+
+## Wolrdometer
+https://www.worldometers.info/coronavirus/coronavirus-cases/
+The worldometer tracking of cases and deaths by country. Can also view growth rate, recoveries, and new case info.
