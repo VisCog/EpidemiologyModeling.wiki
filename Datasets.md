@@ -21,7 +21,7 @@ https://www.academicdatascience.org/covid
 The Academic Data Science Alliance is working with partners to pull together data sets and data science resources related to the COVID-19 pandemic. Initiated by conversations with Columbia, NYU, UC Berkeley, and UW.
 
 ## Figshare Dimensions
-[Dimensions](https://covid-19.dimensions.ai) has a lot of datasets related to COVID-19 as well as a repository of publications. 
+[Dimensions](https://covid-19.dimensions.ai) has a lot of datasets related to COVID-19 as well as a repository of publications. Lots of biological stuff but also some data on Africa, data from tweets about coronavirus, and "attitude studies" in Spain about the effects of learning about the virus on attitudes towards it. 
 
 ## Wolrdometer
 https://www.worldometers.info/coronavirus/coronavirus-cases/
