@@ -36,6 +36,7 @@ https://www.cuebiq.com/visitation-insights-covid19/?utm_source=nyt&utm_medium=ar
 Weekly mobility index calculated from cell phone location data for each county within the US. Example data usage: https://www.nytimes.com/interactive/2020/04/02/us/coronavirus-social-distancing.html 
 
 ## US General Health Data
-National Health & Nutrition Examination Survey. The diseases, medical conditions, and health indicators to be studied include cardiovascular disease, diabetes, infectious disease, obesity, respiratory disease & many other physical risk factors that could be useful parameters for a covid model. Combines interviews and physical examinations. 
 https://www.cdc.gov/nchs/nhanes/about_nhanes.htm
+National Health & Nutrition Examination Survey. The diseases, medical conditions, and health indicators to be studied include cardiovascular disease, diabetes, infectious disease, obesity, respiratory disease & many other physical risk factors that could be useful parameters for a covid model. Combines interviews and physical examinations. 
+
 
