@@ -26,3 +26,12 @@ The Academic Data Science Alliance is working with partners to pull together dat
 ## Wolrdometer
 https://www.worldometers.info/coronavirus/coronavirus-cases/
 The worldometer tracking of cases and deaths by country. Can also view growth rate, recoveries, and new case info.
+
+## Citymapper Mobility Index 
+https://citymapper.com/cmi
+The index is calculated by comparing trips planned using the Citymapper app. Data are available for large cities around the world and downloadable. 
+
+## Cuebiq Mobility Index 
+https://www.cuebiq.com/visitation-insights-covid19/?utm_source=nyt&utm_medium=article&utm_campaign=organic
+Weekly mobility index calculated from cell phone location data for each county within the US. Example data usage: https://www.nytimes.com/interactive/2020/04/02/us/coronavirus-social-distancing.html Numbers are available on the website dashboard or can be downloaded as pdf. 
+
