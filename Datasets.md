@@ -1,7 +1,13 @@
 ## Covid Tracking
-US only, state by state
+_Region: US only, state by state_
+_COVID Tests Positive, COVID Tests Negative, COVID Tests Pending_
+_Hospitalized Currently, Hospitalized Cummulative_
+_Bla bla bla_
+_Data format: spreadsheet or via API (JSON and CSV)_
+_Updated daily._
+
 https://covidtracking.com/data/
-data available as spreadsheet or via API (JSON and CSV).
+
 
 ## NYTimes
 US only, state by state
