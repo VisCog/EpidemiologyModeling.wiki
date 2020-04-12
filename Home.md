@@ -4,6 +4,7 @@ Here are the papers for next week. The first one is the IHME model (pdf attached
 https://www.medrxiv.org/content/10.1101/2020.03.27.20043752v1
 
 The second is the Imperial model … which is a lot more complex.
+https://spiral.imperial.ac.uk/handle/10044/1/77482
 
 
 ### Welcome to the EpidemiologyModeling wiki!
