@@ -1,3 +1,11 @@
+## Readings for 4/16
+
+Here are the papers for next week. The first one is the IHME model (pdf attached, webpage of current predictions here …
+https://www.medrxiv.org/content/10.1101/2020.03.27.20043752v1
+
+The second is the Imperial model … which is a lot more complex.
+
+
 ### Welcome to the EpidemiologyModeling wiki!
 
 _“The best thing for disturbances of the spirit is to learn. That is the only thing that never fails. You may grow old and trembling in your anatomies, you may lie awake at night listening to the disorder of your veins, you may miss your only love and lose your moneys to a monster, you may see the world about you devastated by evil lunatics, or know your honor trampled in the sewers of baser minds. There is only one thing for it then--to learn. Learn why the world wags and what wags it. That is the only thing which the poor mind can never exhaust, never alienate, never be tortured by, never fear or distrust, and never dream of regretting.”_
