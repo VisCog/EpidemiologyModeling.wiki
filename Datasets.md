@@ -1,59 +1,87 @@
-## Covid Tracking
-_Region: US only, state by state_
-_COVID Tests Positive, COVID Tests Negative, COVID Tests Pending_
-_Hospitalized Currently, Hospitalized Cummulative_
-_Bla bla bla_
-_Data format: spreadsheet or via API (JSON and CSV)_
-_Updated daily._
+_If you can't find what you're looking for, try exploring the resources in [**Other dataset collections**](https://github.com/VisCog/EpidemiologyModeling/wiki/Datasets#other-dataset-collections) at the bottom._
 
+_Please be clear and succinct when adding new sites, and try to maintain organization and format for new entries. Thanks!_
+
+
+
+
+# Case tracking
+
+
+### COVID Tracking Project
+`date,state,totalPositives,totalNegatives,reportingReliability,totalDeaths,geoID`\
+US only\
+JSON, CSV\
 https://covidtracking.com/data/
 
-
-## NYTimes
-US only, state by state
+### NYTimes
+`date,county,state,geoID,totalCases,totalDeaths`\
+US only\
+CSV\
 https://github.com/nytimes/covid-19-data
 
-## European Centre for Disease Prevention and Control 
+### Euro CDC
+`date,totalCases,totalDeaths,countriesAndTerritories,geoId,2018pop`\
+CSV, JSON, XML\
 https://www.ecdc.europa.eu/en/geographical-distribution-2019-ncov-cases
 
-All countries, available as CSV, JSON and XML
-
-## Nextstrain
+### Nextstrain
+`clade,country,state/province,host,date`\
+Phylogeny and spread, for COVID and other viruses\
+JSON\
 https://nextstrain.org/ncov
-Tracks the spread of coronavirus, inferred from tracking how the genome evolves and mutates. The data visualization is excellent, but scroll down for info on where the data comes from and how to access it. Nextstrain isn't limited to coronavirus so it could be helpful for those who were asking about data for other viruses.
 
-## Academic Data Science Alliance
-https://www.academicdatascience.org/covid
-The Academic Data Science Alliance is working with partners to pull together data sets and data science resources related to the COVID-19 pandemic. Initiated by conversations with Columbia, NYU, UC Berkeley, and UW.
-
-## Figshare Dimensions
-[Dimensions](https://covid-19.dimensions.ai) has a lot of datasets related to COVID-19 as well as a repository of publications. Lots of biological stuff but also some data on Africa, data from tweets about coronavirus, and "attitude studies" in Spain about the effects of learning about the virus on attitudes towards it. 
-
-## Wolrdometer
+### Worldometer
+Total cases, new cases, active cases, recoveries, serious+critical cases, growth factor, closed-case CFR\
 https://www.worldometers.info/coronavirus/coronavirus-cases/
-The worldometer tracking of cases and deaths by country. Can also view growth rate, recoveries, and new case info.
-
-## Citymapper Mobility Index 
-https://citymapper.com/cmi
-The index is calculated by comparing trips planned using the Citymapper app. Data are available for large cities around the world and can be downloaded. 
-
-## Cuebiq Mobility Index 
-https://www.cuebiq.com/visitation-insights-covid19/?utm_source=nyt&utm_medium=article&utm_campaign=organic
-Weekly mobility index calculated from cell phone location data for each county within the US. Example data usage: https://www.nytimes.com/interactive/2020/04/02/us/coronavirus-social-distancing.html 
-
-## US General Health Data
-https://www.cdc.gov/nchs/nhanes/about_nhanes.htm
-National Health & Nutrition Examination Survey. The diseases, medical conditions, and health indicators to be studied include cardiovascular disease, diabetes, infectious disease, obesity, respiratory disease & many other physical risk factors that could be useful parameters for a covid model. Combines interviews and physical examinations. 
 
 
-Oxford Covid-19 Evidence Service
+# Fatality rates
 
-Case Fatality Rate (CFR) estimates, the country-specific issues affecting the CFR, and provides a current best estimate of the CFR, and more importantly, the Infection Fatality Rate (IFR).
 
-The IFR estimates the fatality rate in all those with infection: the detected disease (cases) and those with an undetected disease (asymptomatic and not tested group).
-
+### CEBM, Oxford
+Fatality rates by country, age range, sex\
 https://www.cebm.net/covid-19/global-covid-19-case-fatality-rates/
-Estimates of the severity of coronavirus disease 2019: a model-based analysis, Lancet
 
+### Lancet
+CFR and IFR total and by age group; cases, severe cases, hospitalization rates by age group\
 https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30243-7/fulltext
 
+
+
+# Mobility tracking
+
+
+### Citymapper
+Movement rate by city and date\
+Based on # of trips planned with Citymapper navigation app\
+https://citymapper.com/cmi
+
+### Cuebiq
+Mobility index by county and week\
+Based on cell location data\
+US only\
+https://www.cuebiq.com/visitation-insights-covid19/?utm_source=nyt&utm_medium=article&utm_campaign=organic
+
+
+# US general health stats
+
+
+### CDC NHANES
+Prevalence rates by major disease and year\
+These physical risk factors could be useful for a COVID model\
+https://www.cdc.gov/nchs/nhanes/about_nhanes.htm
+
+
+
+# Other dataset collections
+
+
+### Academic Data Sci Alliance
+datasets + lots of other cool COVID-19 resources\
+https://www.academicdatascience.org/covid
+
+### Figshare Dimensions
+datasets + other COVID-19 research\
+Lots of biological stuff but also some data on Africa, data from tweets about coronavirus, and "attitude studies" in Spain about the effects of learning about the virus on attitudes towards it.\
+https://covid-19.dimensions.ai
