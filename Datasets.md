@@ -95,3 +95,7 @@ https://www.academicdatascience.org/covid
 datasets + other COVID-19 research\
 Lots of biological stuff but also some data on Africa, data from tweets about coronavirus, and "attitude studies" in Spain about the effects of learning about the virus on attitudes towards it.\
 https://covid-19.dimensions.ai
+
+### UW HGIS
+Tons of data sources and code in their GitHub: https://github.com/jakobzhao/virus \
+Situational heat-map: https://hgis.uw.edu/virus/
