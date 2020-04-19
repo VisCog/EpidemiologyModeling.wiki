@@ -98,4 +98,4 @@ https://covid-19.dimensions.ai
 
 ### UW HGIS
 Tons of data sources and code in their GitHub: https://github.com/jakobzhao/virus \
-Situational heat-map: https://hgis.uw.edu/virus/
+Global situational heat-map: https://hgis.uw.edu/virus/
